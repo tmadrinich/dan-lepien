@@ -38,9 +38,18 @@
 </div></section>
 
 <section style="padding-top:0"><div class="wrap">
- <h3>Videos</h3><div class="videos"><a href="https://www.youtube.com/channel/UCrs8MDhMkP9noOtbAg6_QaA/search?query=Country%20Proud">Country Proud<small>Official Music Video</small></a><a href="https://www.youtube.com/channel/UCrs8MDhMkP9noOtbAg6_QaA/search?query=Jukebox%20My%20Troubles%20Away">Jukebox My Troubles Away<small>Official Music Video</small></a><a href="https://www.youtube.com/channel/UCrs8MDhMkP9noOtbAg6_QaA/search?query=The%20Man%20For%20You">The Man For You<small>Official Music Video</small></a><a href="https://www.youtube.com/channel/UCrs8MDhMkP9noOtbAg6_QaA/search?query=Neon%20Dream">Neon Dream<small>Live Band Performance</small></a><a href="https://www.youtube.com/channel/UCrs8MDhMkP9noOtbAg6_QaA/search?query=Jukebox%20My%20Troubles%20Away">Jukebox My Troubles Away<small>Live Band Performance</small></a><a href="https://www.youtube.com/channel/UCrs8MDhMkP9noOtbAg6_QaA/search?query=For%20You%20I%20Can">For You I Can<small>Acoustic Performance</small></a></div>
+ <h3>Videos</h3>
+ <div class="yt-main"><iframe title="Dan Lepien videos" src="https://www.youtube-nocookie.com/embed/videoseries?list=UUrs8MDhMkP9noOtbAg6_QaA&amp;rel=0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe></div>
+ 
+ <div class="btns" style="margin-top:22px"><a class="btn b2" href="https://www.youtube.com/channel/UCrs8MDhMkP9noOtbAg6_QaA">More on YouTube</a></div>
 </div></section>
 </main>
+<script>
+document.querySelectorAll('.yt').forEach(function(b){b.addEventListener('click',function(){
+ var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+b.dataset.id+'?autoplay=1&rel=0';
+ f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.title=b.getAttribute('aria-label');
+ b.replaceWith(f);});});
+</script>
 <footer><div class="wrap">
 <a href="../"><img src="../assets/img/logo-gold.png" alt="Dan Lepien" width="85" height="36"></a>
 <nav aria-label="Social"><a href="https://facebook.com/danlepienofficial">Facebook</a><a href="https://instagram.com/dan.lepienofficial">Instagram</a><a href="https://www.tiktok.com/@danlepienofficial">TikTok</a><a href="https://open.spotify.com/artist/3E6ETpyoG3FUZ3oBygVkFn">Spotify</a><a href="https://music.apple.com/us/artist/dan-lepien/1486772541">Apple Music</a><a href="https://www.youtube.com/channel/UCrs8MDhMkP9noOtbAg6_QaA">YouTube</a></nav>
