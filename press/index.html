@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Press & Radio | Dan Lepien</title>
+<meta name="description" content="Press quotes, reviews and radio support for Dan Lepien.">
+<meta property="og:title" content="Press & Radio | Dan Lepien"><meta property="og:description" content="Press quotes, reviews and radio support for Dan Lepien.">
+<meta property="og:image" content="../assets/img/live.jpg"><meta property="og:type" content="website">
+<link rel="icon" href="../assets/img/favicon.png">
+<link rel="preload" href="../assets/fonts/alfa-slab-one-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css">
+</head><body><header class="nav solid"><div class="wrap">
+<a href="../" aria-label="Dan Lepien home"><img src="../assets/img/logo-gold.png" alt="Dan Lepien" width="137" height="58"></a>
+<button class="menu-btn" aria-expanded="false" aria-controls="menu">Menu</button>
+<ul id="menu">
+<li><a href="../#shows">Shows</a></li><li><a href="../#music">Music</a></li>
+<li><a href="../presskit/">Press Kit</a></li><li><a href="../press/">Press</a></li>
+<li><a href="../testimonials/">Testimonials</a></li><li><a class="cta" href="../#book">Book Dan</a></li>
+</ul></div></header>
+<main>
+<div class="page-head"><div class="wrap"><div class="lbl">Press &amp; Radio</div><h1>What They're <em>Saying</em></h1></div></div>
+<section style="padding-top:20px"><div class="wrap press-list"><div class="item"><p>“Drawing comparisons to traditional country legends such as George Strait and Daryle Singletary.”</p><cite><b>Ellary Prentice</b> — Sauk Rapids Journalist</cite></div><div class="item"><p>“The greatest thing about the album is also the one thing you can bring up as a concern.”</p><cite><b>Trigger</b> — Saving Country Music · Review of The Honky Tonk Traditional (8/10) · <a href="https://savingcountrymusic.com/album-review-dan-lepiens-the-honky-tonk-traditional/">Read</a></cite></div><div class="item"><p>“Lepien tapped into Wisconsin&#x27;s Kwik Trip pride.”</p><cite><b>Piet Levy</b> — Milwaukee Journal Sentinel · 10 Top Milwaukee Albums for October, 2023</cite></div><div class="item"><p>“While there aren&#x27;t many original country acts making waves locally...”</p><cite><b>Breaking and Entering MKE</b> — On the “For You I Can” single · July 2022</cite></div><div class="item"><p>“I implore Young fans to check out the Sauk City-born Lepien.”</p><cite><b>Piet Levy</b> — Milwaukee Journal Sentinel · Top 11 Shows at the 2021 Wisconsin State Fair</cite></div><div class="item"><p>“The cowboy hatted Milwaukee singer effectively evokes much of the best of the 1970s-&#x27;90s.”</p><cite><b>Jamie Lee Rake</b> — Shepherd Express · On the “A Country Mile” EP, August 2021</cite></div></div></section>
+<section style="padding-top:0"><div class="wrap">
+ <h3>Radio Support</h3>
+ <p class="prose" style="color:var(--soft);font-size:18px">Spun on country stations across the Midwest and beyond. Thank you to every station playing Dan's music.</p>
+ <!-- TODO: add station logos from the current site -->
+</div></section>
+</main>
+<footer><div class="wrap">
+<a href="../"><img src="../assets/img/logo-gold.png" alt="Dan Lepien" width="85" height="36"></a>
+<nav aria-label="Social"><a href="https://facebook.com/danlepienofficial">Facebook</a><a href="https://instagram.com/dan.lepienofficial">Instagram</a><a href="https://www.tiktok.com/@danlepienofficial">TikTok</a><a href="https://open.spotify.com/artist/3E6ETpyoG3FUZ3oBygVkFn">Spotify</a><a href="https://music.apple.com/us/artist/dan-lepien/1486772541">Apple Music</a><a href="https://www.youtube.com/channel/UCrs8MDhMkP9noOtbAg6_QaA">YouTube</a></nav>
+<span>© <span id="yr">2026</span> Dan Lepien Music LLC</span>
+</div></footer>
+<div class="sticky-book"><a class="btn b1" href="../#book">Book Dan</a><a class="btn b2" href="../#shows">Shows</a></div>
+<script>
+document.getElementById('yr').textContent=new Date().getFullYear();
+var mb=document.querySelector('.menu-btn'),mu=document.getElementById('menu');
+mb.addEventListener('click',function(){var o=mu.classList.toggle('open');mb.setAttribute('aria-expanded',o)});
+mu.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){mu.classList.remove('open');mb.setAttribute('aria-expanded','false')})});
+</script>
+</body></html>
