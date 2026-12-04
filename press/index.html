@@ -8,7 +8,7 @@
 <link rel="icon" href="../assets/img/favicon.png">
 <link rel="preload" href="../assets/fonts/alfa-slab-one-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/site.css">
-</head><body><header class="nav solid"><div class="wrap">
+</head><body><header class="nav"><div class="wrap">
 <a href="../" aria-label="Dan Lepien home"><img src="../assets/img/logo-gold.png" alt="Dan Lepien" width="137" height="58"></a>
 <button class="menu-btn" aria-expanded="false" aria-controls="menu">Menu</button>
 <ul id="menu">
@@ -34,7 +34,9 @@
 <script>
 document.getElementById('yr').textContent=new Date().getFullYear();
 var mb=document.querySelector('.menu-btn'),mu=document.getElementById('menu');
-mb.addEventListener('click',function(){var o=mu.classList.toggle('open');mb.setAttribute('aria-expanded',o)});
-mu.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){mu.classList.remove('open');mb.setAttribute('aria-expanded','false')})});
+var hd=document.querySelector('.nav');
+function sc(){hd.classList.toggle('scrolled',window.scrollY>40)}sc();window.addEventListener('scroll',sc,{passive:true});
+mb.addEventListener('click',function(){var o=mu.classList.toggle('open');hd.classList.toggle('menu-open',o);mb.setAttribute('aria-expanded',o)});
+mu.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){mu.classList.remove('open');hd.classList.remove('menu-open');mb.setAttribute('aria-expanded','false')})});
 </script>
 </body></html>

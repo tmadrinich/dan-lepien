@@ -23,10 +23,13 @@ h3{font-family:Oswald;font-weight:500;letter-spacing:.14em;text-transform:upperc
 section{padding:120px 0}
 
 /* NAV */
-.nav{position:absolute;top:0;left:0;right:0;z-index:10}
-.nav.solid{position:relative;background:var(--ink);border-bottom:1px solid var(--line)}
-.nav .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:22px;padding-bottom:22px}
-.nav img{height:58px;width:auto}
+.nav{position:fixed;top:0;left:0;right:0;z-index:40;background:transparent;border-bottom:1px solid transparent;transition:background .25s,border-color .25s,box-shadow .25s}
+.nav.scrolled,.nav.menu-open{background:rgba(18,15,12,.94);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom-color:var(--line);box-shadow:0 6px 24px rgba(0,0,0,.35)}
+.nav .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:22px;padding-bottom:22px;transition:padding .25s}
+.nav.scrolled .wrap{padding-top:12px;padding-bottom:12px}
+.nav img{height:58px;width:auto;transition:height .25s}
+.nav.scrolled img{height:44px}
+section[id]{scroll-margin-top:80px}
 .nav ul{display:flex;gap:34px;list-style:none;align-items:center}
 .nav li a{font-family:Oswald;font-weight:500;font-size:15px;letter-spacing:.18em;text-transform:uppercase}
 .nav li a:hover{color:var(--gold)}
@@ -94,7 +97,7 @@ form.contact button{justify-self:start}
 .direct{margin-top:30px;color:var(--mute);font-size:16px}.direct a{color:var(--gold);text-decoration:underline}
 
 /* LISTS / PAGES */
-.page-head{padding:90px 0 40px}
+.page-head{padding:160px 0 40px}
 .page-head h1{font-size:84px;line-height:1}
 .chips{display:flex;flex-wrap:wrap;gap:10px}
 .chips span{border:1px solid var(--line);background:var(--card);padding:10px 16px;font-size:15px;border-radius:2px}
@@ -130,7 +133,7 @@ footer nav a:hover{color:var(--gold)}
 }
 @media(max-width:700px){
  .wrap{padding:0 22px}
- .nav img{height:42px}
+ .nav img{height:42px}.nav.scrolled img{height:36px}
  .menu-btn{display:block}
  .nav ul{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:var(--ink);border-bottom:1px solid var(--line);padding:8px 22px 18px}
  .nav ul.open{display:flex}
@@ -146,7 +149,7 @@ footer nav a:hover{color:var(--gold)}
  .awards span{justify-content:center;flex-wrap:wrap;gap:6px}
  section{padding:72px 0}
  h2{font-size:42px;margin-bottom:26px}
- .page-head{padding:56px 0 20px}.page-head h1{font-size:48px}
+ .page-head{padding:120px 0 20px}.page-head h1{font-size:48px}
  .music:before{background:rgba(18,15,12,.86)}
  .plat{flex-wrap:wrap}.plat a{flex:1 1 30%;font-size:12px;padding:12px 4px}
  .grid2{grid-template-columns:1fr;gap:44px}
