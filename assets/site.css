@@ -118,11 +118,16 @@ form.contact button{justify-self:start}
 .press-list .item cite b{color:var(--cream);font-weight:500}
 .press-list .item a{color:var(--gold);text-decoration:underline}
 
-footer{border-top:1px solid var(--line);padding:36px 0 40px;color:var(--mute);font-size:14px}
-footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
-footer img{height:36px;width:auto}
-footer nav{display:flex;gap:18px;flex-wrap:wrap}
-footer nav a:hover{color:var(--gold)}
+footer{border-top:1px solid var(--line);padding:56px 0 48px;color:var(--mute);font-size:14px}
+.foot{display:flex;flex-direction:column;align-items:center;text-align:center;gap:24px}
+.foot-logo img{height:48px;width:auto}
+.social{display:flex;gap:14px}
+.social a{display:flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;border:1px solid var(--line);color:var(--cream);transition:color .2s,border-color .2s,background .2s}
+.social a:hover{color:var(--ink);background:var(--gold);border-color:var(--gold)}
+.stream{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 26px}
+.stream a{font-family:Oswald;font-weight:500;letter-spacing:.18em;text-transform:uppercase;font-size:13px;color:var(--soft)}
+.stream a:hover{color:var(--gold)}
+.copy{font-size:13px;color:var(--mute)}
 
 /* STICKY MOBILE BOOK */
 .sticky-book{display:none}
@@ -162,7 +167,6 @@ footer nav a:hover{color:var(--gold)}
  form.contact button{justify-self:stretch}
  .press-list .item p{font-size:21px}
  .acc li{grid-template-columns:56px 1fr;font-size:16px}
- footer .wrap{flex-direction:column;text-align:center}
  body{padding-bottom:76px}
  .sticky-book{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:50;gap:10px;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:rgba(18,15,12,.94);backdrop-filter:blur(8px);border-top:1px solid var(--line)}
  .sticky-book a{flex:1;text-align:center;padding:14px 10px;font-size:14px}
