@@ -92,7 +92,7 @@
  <div class="lbl">Booking</div>
  <h2>Book <em>Dan</em></h2>
  <p>Full band or acoustic. Fairs, festivals, clubs and private events.</p>
- <form class="contact" id="contact" action="https://formspree.io/f/FORM_ID" method="POST">
+ <form class="contact" id="contact" action="https://formspree.io/f/xzegpazy" method="POST">
   <div><label for="f-name">Name</label><input id="f-name" name="name" required autocomplete="name"></div>
   <div><label for="f-email">Email</label><input id="f-email" name="email" type="email" required autocomplete="email"></div>
   <div><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" autocomplete="tel"></div>
@@ -100,6 +100,7 @@
   <div><label for="f-date">Date</label><input id="f-date" name="date" type="date"></div>
   <div><label for="f-loc">Venue / City</label><input id="f-loc" name="location"></div>
   <div class="full"><label for="f-msg">Details</label><textarea id="f-msg" name="message" required placeholder="Full band or acoustic, set length, budget..."></textarea></div>
+  <input type="hidden" name="_subject" value="New booking request from danlepien.com">
   <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
   <button class="btn b1" type="submit">Send Booking Request</button>
   <div class="form-status" role="status" aria-live="polite"></div>
@@ -113,10 +114,11 @@
  f.addEventListener('submit',function(e){
   e.preventDefault();
   if(f.action.indexOf('FORM_ID')>-1){s.textContent='Form not connected yet. Please email DanLepienMusic@gmail.com.';return}
-  s.textContent='Sending...';
+  var bt=f.querySelector('button');bt.disabled=true;s.textContent='Sending...';
   fetch(f.action,{method:'POST',body:new FormData(f),headers:{'Accept':'application/json'}})
   .then(function(r){if(r.ok){f.reset();s.textContent='Thanks! Dan will get back to you soon.'}else{throw 0}})
-  .catch(function(){s.textContent='Something went wrong. Please email DanLepienMusic@gmail.com.'});
+  .catch(function(){s.textContent='Something went wrong. Please email DanLepienMusic@gmail.com.'})
+  .finally(function(){bt.disabled=false});
  });
 })();
 </script>
