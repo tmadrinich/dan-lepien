@@ -193,3 +193,12 @@ footer{border-top:1px solid var(--line);padding:56px 0 48px;color:var(--mute);fo
 .videos.two{grid-template-columns:1fr 1fr}
 .videos.two .yt-play{width:80px;height:80px;margin:-40px 0 0 -40px}.videos.two .yt-play:after{left:32px;top:25px;border-width:15px 0 15px 22px}
 @media(max-width:700px){.videos.two{grid-template-columns:1fr}}
+
+/* Release banner */
+.ann{position:fixed;top:0;left:0;right:0;z-index:60;height:40px;display:flex;justify-content:center;align-items:center;gap:10px;padding:0 16px;background:#B5402F;color:var(--cream);font-family:Oswald;font-weight:500;font-size:13px;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap;transition:background .2s}
+.ann:hover{background:#9A3426}
+.ann:focus-visible{outline:2px solid var(--gold);outline-offset:-4px}
+.ann .dot{opacity:.55}
+body.has-ann{padding-top:40px}
+body.has-ann .nav{top:40px}
+@media (max-width:600px){.ann{font-size:12px;letter-spacing:.1em;gap:8px}.ann .wide{display:none}}
